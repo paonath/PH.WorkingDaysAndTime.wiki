@@ -1,6 +1,6 @@
 # Welcome to the PH.WorkingDaysAndTime wiki!
 
 ## Section
-* Config
+* [Configuration](/paonath/PH.WorkingDaysAndTime/wiki/Config)
 
 
