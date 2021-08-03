@@ -1,10 +1,9 @@
-# Calculated HoliDay
 A holiday calculated runtime, giving year param.
 
 The code above explain how to create a calculated-holiday for U.S. ThanksgivingDay (the fourth Thursday of November)
 
-**ThanksgivingDay**
-```c#
+### ThanksgivingDay
+```csharp
     /// <summary>
     /// U.S. Thanksgiving Day
     ///
